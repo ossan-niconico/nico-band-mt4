@@ -28,7 +28,8 @@ MT4 用です。MT5 では使えません。
 
 ## 入れ方
 
-1. このページの上にあるファイルの一覧から、`SIN-nico-band.mq4` を押して開きます。右上のダウンロードのボタン（Download raw file）で保存します。
+1. 次のリンクを押して、`SIN-nico-band.mq4` を保存します。押すとダウンロードが始まります。
+   https://github.com/ossan-niconico/nico-band-mt4/releases/latest/download/SIN-nico-band.mq4
 2. MT4 のメニューの「ファイル」→「データフォルダを開く」を選びます。
 3. 開いたフォルダの MQL4 → Indicators に、保存したファイルを入れます。
 4. MT4 を再起動します。再起動の時に、MT4 がファイルを使える形に変えます（コンパイル）。
